@@ -1,0 +1,14 @@
+{
+  "name": "hotel-management-system",
+  "version": "1.0.0",
+  "description": "Full-stack Professional Hotel Management System",
+  "private": true,
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "start:server": "npm --prefix server start",
+    "build:client": "npm --prefix client run build",
+    "db:init": "node server/utils/initDb.js",
+    "db:migrate": "node server/utils/migrateV2.js"
+  }
+}
